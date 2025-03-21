@@ -1,0 +1,4 @@
+module GoogleUtilities_Environment {
+umbrella "/Users/romibonomo/Library/Developer/Xcode/DerivedData/HauteVision-dnxlrwzgsyedulcsqqrghrootezg/SourcePackages/checkouts/GoogleUtilities/GoogleUtilities/Environment/Public"
+export *
+}

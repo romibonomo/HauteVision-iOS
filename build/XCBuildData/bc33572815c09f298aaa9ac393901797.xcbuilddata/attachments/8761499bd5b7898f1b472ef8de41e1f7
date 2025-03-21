@@ -1,0 +1,4 @@
+module FirebaseCore {
+umbrella header "/Users/romibonomo/Library/Developer/Xcode/DerivedData/HauteVision-dnxlrwzgsyedulcsqqrghrootezg/SourcePackages/checkouts/firebase-ios-sdk/FirebaseCore/Sources/Public/FirebaseCore/FirebaseCore.h"
+export *
+}

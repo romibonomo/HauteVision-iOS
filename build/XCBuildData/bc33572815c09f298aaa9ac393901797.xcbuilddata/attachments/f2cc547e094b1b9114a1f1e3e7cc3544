@@ -1,0 +1,4 @@
+module GoogleAppMeasurementTarget {
+umbrella "/Users/romibonomo/Library/Developer/Xcode/DerivedData/HauteVision-dnxlrwzgsyedulcsqqrghrootezg/SourcePackages/checkouts/GoogleAppMeasurement/GoogleAppMeasurementWrapper/include"
+export *
+}

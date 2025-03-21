@@ -1,0 +1,4 @@
+module grpcWrapper {
+umbrella "/Users/romibonomo/Library/Developer/Xcode/DerivedData/HauteVision-dnxlrwzgsyedulcsqqrghrootezg/SourcePackages/checkouts/grpc-binary/grpc-Wrapper/include"
+export *
+}

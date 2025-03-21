@@ -1,0 +1,4 @@
+module leveldb {
+umbrella "/Users/romibonomo/Library/Developer/Xcode/DerivedData/HauteVision-dnxlrwzgsyedulcsqqrghrootezg/SourcePackages/checkouts/leveldb/include"
+export *
+}
