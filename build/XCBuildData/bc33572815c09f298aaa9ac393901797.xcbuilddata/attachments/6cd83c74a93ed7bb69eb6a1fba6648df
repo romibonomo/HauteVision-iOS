@@ -1,4 +1,0 @@
-module FirebaseCoreExtension {
-umbrella "/Users/romibonomo/Library/Developer/Xcode/DerivedData/HauteVision-dnxlrwzgsyedulcsqqrghrootezg/SourcePackages/checkouts/firebase-ios-sdk/FirebaseCore/Extension"
-export *
-}

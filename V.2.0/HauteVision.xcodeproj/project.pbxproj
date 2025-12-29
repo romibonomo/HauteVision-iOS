@@ -1,0 +1,636 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		16051A352DBC1CF9004FBAE0 /* GlaucomaView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16051A312DBC1CF7004FBAE0 /* GlaucomaView.swift */; };
+		16051A362DBC1CF9004FBAE0 /* GlaucomaMeasurement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16051A322DBC1CF8004FBAE0 /* GlaucomaMeasurement.swift */; };
+		16051A372DBC1CF9004FBAE0 /* GlaucomaDataEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16051A332DBC1CF8004FBAE0 /* GlaucomaDataEntryView.swift */; };
+		16051A382DBC1CF9004FBAE0 /* GlaucomaViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16051A342DBC1CF8004FBAE0 /* GlaucomaViewModel.swift */; };
+		16269E962DF235090035DA57 /* AboutUsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16269E952DF235090035DA57 /* AboutUsView.swift */; };
+		16544E5F2DA06CD50044E75D /* KeratoconusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16544E3E2DA06CD20044E75D /* KeratoconusView.swift */; };
+		16544E602DA06CD50044E75D /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16544E3F2DA06CD20044E75D /* MainTabView.swift */; };
+		16544E642DA06CD50044E75D /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16544E432DA06CD20044E75D /* ContentView.swift */; };
+		16544E652DA06CD50044E75D /* SharedTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16544E442DA06CD20044E75D /* SharedTypes.swift */; };
+		16544E662DA06CD50044E75D /* MyHealthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16544E452DA06CD20044E75D /* MyHealthView.swift */; };
+		16544E682DA06CD50044E75D /* DryEyeDataEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16544E472DA06CD30044E75D /* DryEyeDataEntryView.swift */; };
+		16544E692DA06CD50044E75D /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16544E482DA06CD30044E75D /* AuthViewModel.swift */; };
+		16544E6A2DA06CD50044E75D /* InputView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16544E492DA06CD30044E75D /* InputView.swift */; };
+		16544E6B2DA06CD50044E75D /* KeratoconusMeasurement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16544E4A2DA06CD30044E75D /* KeratoconusMeasurement.swift */; };
+		16544E6C2DA06CD50044E75D /* RegistrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16544E4B2DA06CD30044E75D /* RegistrationView.swift */; };
+		16544E6D2DA06CD50044E75D /* HauteVisionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16544E4C2DA06CD30044E75D /* HauteVisionApp.swift */; };
+		16544E6E2DA06CD50044E75D /* KeratoconusViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16544E4D2DA06CD30044E75D /* KeratoconusViewModel.swift */; };
+		16544E6F2DA06CD50044E75D /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16544E4E2DA06CD30044E75D /* ProfileView.swift */; };
+		16544E702DA06CD50044E75D /* DataGraphView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16544E4F2DA06CD30044E75D /* DataGraphView.swift */; };
+		16544E722DA06CD50044E75D /* CornealTransplantViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16544E512DA06CD40044E75D /* CornealTransplantViewModel.swift */; };
+		16544E732DA06CD50044E75D /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16544E522DA06CD40044E75D /* LoginView.swift */; };
+		16544E752DA06CD50044E75D /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16544E542DA06CD40044E75D /* User.swift */; };
+		16544E762DA06CD50044E75D /* FuchsDystrophyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16544E552DA06CD40044E75D /* FuchsDystrophyView.swift */; };
+		16544E772DA06CD50044E75D /* KeratoconusDataEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16544E562DA06CD40044E75D /* KeratoconusDataEntryView.swift */; };
+		16544E782DA06CD50044E75D /* DryEyeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16544E572DA06CD40044E75D /* DryEyeViewModel.swift */; };
+		16544E792DA06CD50044E75D /* CornealTransplantView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16544E582DA06CD40044E75D /* CornealTransplantView.swift */; };
+		16544E7A2DA06CD50044E75D /* CornealTransplantDataEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16544E592DA06CD40044E75D /* CornealTransplantDataEntryView.swift */; };
+		16544E7B2DA06CD50044E75D /* EditProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16544E5A2DA06CD50044E75D /* EditProfileView.swift */; };
+		16544E7E2DA06CD50044E75D /* DryEyeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16544E5D2DA06CD50044E75D /* DryEyeView.swift */; };
+		16544E7F2DA06CD50044E75D /* MyRemindersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16544E5E2DA06CD50044E75D /* MyRemindersView.swift */; };
+		165EEF422DDADCCA00EB98FA /* ChartContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 165EEF412DDADCCA00EB98FA /* ChartContentView.swift */; };
+		165EEF472DDECAEC00EB98FA /* RetinaInjectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 165EEF432DDECAEC00EB98FA /* RetinaInjectionView.swift */; };
+		165EEF482DDECAEC00EB98FA /* RetinaInjectionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 165EEF442DDECAEC00EB98FA /* RetinaInjectionViewModel.swift */; };
+		165EEF492DDECAEC00EB98FA /* RetinaInjectionDataEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 165EEF452DDECAEC00EB98FA /* RetinaInjectionDataEntryView.swift */; };
+		165EEF4A2DDECAEC00EB98FA /* RetinaInjectionMeasurement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 165EEF462DDECAEC00EB98FA /* RetinaInjectionMeasurement.swift */; };
+		169B8FE12DFC8F4A00086647 /* Launch Screen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 169B8FE02DFC8F4900086647 /* Launch Screen.storyboard */; };
+		16C6F5022D7E878000890B64 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 16C6F5012D7E878000890B64 /* FirebaseAnalytics */; };
+		16C6F5082D7E878000890B64 /* FirebaseAppCheck in Frameworks */ = {isa = PBXBuildFile; productRef = 16C6F5072D7E878000890B64 /* FirebaseAppCheck */; };
+		16C6F50A2D7E878000890B64 /* FirebaseAppDistribution-Beta in Frameworks */ = {isa = PBXBuildFile; productRef = 16C6F5092D7E878000890B64 /* FirebaseAppDistribution-Beta */; };
+		16C6F53B2D7E895F00890B64 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 16C6F53A2D7E895F00890B64 /* FirebaseAuth */; };
+		16C6F53D2D7E897100890B64 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 16C6F53C2D7E897100890B64 /* FirebaseFirestore */; };
+		16C6F5512D7E8A2100890B64 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 16C6F5432D7E8A2000890B64 /* Assets.xcassets */; };
+		16C6F5582D7E8A2100890B64 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 16C6F54B2D7E8A2100890B64 /* Preview Assets.xcassets */; };
+		16D97F1A2DA22DB9001EB2C5 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16D97F192DA22DB9001EB2C5 /* Models.swift */; };
+		16E6055E2DA1B82400B865E0 /* FuchsDystrophyDataEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16E6055D2DA1B82400B865E0 /* FuchsDystrophyDataEntryView.swift */; };
+		BD2EBABB2EFC9D7E00BD87F5 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = BD2EBABA2EFC9D7E00BD87F5 /* GoogleService-Info.plist */; };
+		BD2EBABF2EFCA10600BD87F5 /* fr.json in Resources */ = {isa = PBXBuildFile; fileRef = BD2EBABD2EFCA10600BD87F5 /* fr.json */; };
+		BD2EBAC02EFCA10600BD87F5 /* en.json in Resources */ = {isa = PBXBuildFile; fileRef = BD2EBABC2EFCA10600BD87F5 /* en.json */; };
+		BD5BD2952E766A86001012F7 /* LocalizationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD5BD2942E766A86001012F7 /* LocalizationManager.swift */; };
+		BD5BD3322E8F6DDA001012F7 /* BaseDataEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD5BD3312E8F6DDA001012F7 /* BaseDataEntryView.swift */; };
+		BD5BD3342E8F6E16001012F7 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD5BD3332E8F6E16001012F7 /* OnboardingView.swift */; };
+		BD5BD3422E8F6F1C001012F7 /* TransplantMeasurement.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD5BD3412E8F6F1C001012F7 /* TransplantMeasurement.swift */; };
+		BD5BD3442E8F6F57001012F7 /* SharedComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD5BD3432E8F6F57001012F7 /* SharedComponents.swift */; };
+		BD5BD3462E8F6F7C001012F7 /* ErrorHandling.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD5BD3452E8F6F7C001012F7 /* ErrorHandling.swift */; };
+		BD5BD3482E8F6FA8001012F7 /* PerformanceOptimizations.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD5BD3472E8F6FA8001012F7 /* PerformanceOptimizations.swift */; };
+		BD5BD34A2E8F6FCB001012F7 /* MeasurementInfoSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD5BD3492E8F6FCB001012F7 /* MeasurementInfoSheet.swift */; };
+		BD5BD34C2E8F6FE9001012F7 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD5BD34B2E8F6FE9001012F7 /* Extensions.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		16051A312DBC1CF7004FBAE0 /* GlaucomaView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = GlaucomaView.swift; path = HauteVision/GlaucomaView.swift; sourceTree = "<group>"; };
+		16051A322DBC1CF8004FBAE0 /* GlaucomaMeasurement.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = GlaucomaMeasurement.swift; path = HauteVision/GlaucomaMeasurement.swift; sourceTree = "<group>"; };
+		16051A332DBC1CF8004FBAE0 /* GlaucomaDataEntryView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = GlaucomaDataEntryView.swift; path = HauteVision/GlaucomaDataEntryView.swift; sourceTree = "<group>"; };
+		16051A342DBC1CF8004FBAE0 /* GlaucomaViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = GlaucomaViewModel.swift; path = HauteVision/GlaucomaViewModel.swift; sourceTree = "<group>"; };
+		16269E952DF235090035DA57 /* AboutUsView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = AboutUsView.swift; path = HauteVision/AboutUsView.swift; sourceTree = "<group>"; };
+		16544E3E2DA06CD20044E75D /* KeratoconusView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = KeratoconusView.swift; path = HauteVision/KeratoconusView.swift; sourceTree = "<group>"; };
+		16544E3F2DA06CD20044E75D /* MainTabView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = MainTabView.swift; path = HauteVision/MainTabView.swift; sourceTree = "<group>"; };
+		16544E432DA06CD20044E75D /* ContentView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = ContentView.swift; path = HauteVision/ContentView.swift; sourceTree = "<group>"; };
+		16544E442DA06CD20044E75D /* SharedTypes.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = SharedTypes.swift; path = HauteVision/SharedTypes.swift; sourceTree = "<group>"; };
+		16544E452DA06CD20044E75D /* MyHealthView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = MyHealthView.swift; path = HauteVision/MyHealthView.swift; sourceTree = "<group>"; };
+		16544E472DA06CD30044E75D /* DryEyeDataEntryView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = DryEyeDataEntryView.swift; path = HauteVision/DryEyeDataEntryView.swift; sourceTree = "<group>"; };
+		16544E482DA06CD30044E75D /* AuthViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = AuthViewModel.swift; path = HauteVision/AuthViewModel.swift; sourceTree = "<group>"; };
+		16544E492DA06CD30044E75D /* InputView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = InputView.swift; path = HauteVision/InputView.swift; sourceTree = "<group>"; };
+		16544E4A2DA06CD30044E75D /* KeratoconusMeasurement.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = KeratoconusMeasurement.swift; path = HauteVision/KeratoconusMeasurement.swift; sourceTree = "<group>"; };
+		16544E4B2DA06CD30044E75D /* RegistrationView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = RegistrationView.swift; path = HauteVision/RegistrationView.swift; sourceTree = "<group>"; };
+		16544E4C2DA06CD30044E75D /* HauteVisionApp.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = HauteVisionApp.swift; path = HauteVision/HauteVisionApp.swift; sourceTree = "<group>"; };
+		16544E4D2DA06CD30044E75D /* KeratoconusViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = KeratoconusViewModel.swift; path = HauteVision/KeratoconusViewModel.swift; sourceTree = "<group>"; };
+		16544E4E2DA06CD30044E75D /* ProfileView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = ProfileView.swift; path = HauteVision/ProfileView.swift; sourceTree = "<group>"; };
+		16544E4F2DA06CD30044E75D /* DataGraphView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = DataGraphView.swift; path = HauteVision/DataGraphView.swift; sourceTree = "<group>"; };
+		16544E512DA06CD40044E75D /* CornealTransplantViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = CornealTransplantViewModel.swift; path = HauteVision/CornealTransplantViewModel.swift; sourceTree = "<group>"; };
+		16544E522DA06CD40044E75D /* LoginView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = LoginView.swift; path = HauteVision/LoginView.swift; sourceTree = "<group>"; };
+		16544E542DA06CD40044E75D /* User.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = User.swift; path = HauteVision/User.swift; sourceTree = "<group>"; };
+		16544E552DA06CD40044E75D /* FuchsDystrophyView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = FuchsDystrophyView.swift; path = HauteVision/FuchsDystrophyView.swift; sourceTree = "<group>"; };
+		16544E562DA06CD40044E75D /* KeratoconusDataEntryView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = KeratoconusDataEntryView.swift; path = HauteVision/KeratoconusDataEntryView.swift; sourceTree = "<group>"; };
+		16544E572DA06CD40044E75D /* DryEyeViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = DryEyeViewModel.swift; path = HauteVision/DryEyeViewModel.swift; sourceTree = "<group>"; };
+		16544E582DA06CD40044E75D /* CornealTransplantView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = CornealTransplantView.swift; path = HauteVision/CornealTransplantView.swift; sourceTree = "<group>"; };
+		16544E592DA06CD40044E75D /* CornealTransplantDataEntryView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = CornealTransplantDataEntryView.swift; path = HauteVision/CornealTransplantDataEntryView.swift; sourceTree = "<group>"; };
+		16544E5A2DA06CD50044E75D /* EditProfileView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = EditProfileView.swift; path = HauteVision/EditProfileView.swift; sourceTree = "<group>"; };
+		16544E5D2DA06CD50044E75D /* DryEyeView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = DryEyeView.swift; path = HauteVision/DryEyeView.swift; sourceTree = "<group>"; };
+		16544E5E2DA06CD50044E75D /* MyRemindersView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = MyRemindersView.swift; path = HauteVision/MyRemindersView.swift; sourceTree = "<group>"; };
+		165EEF412DDADCCA00EB98FA /* ChartContentView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = ChartContentView.swift; path = HauteVision/ChartContentView.swift; sourceTree = "<group>"; };
+		165EEF432DDECAEC00EB98FA /* RetinaInjectionView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = RetinaInjectionView.swift; path = HauteVision/RetinaInjectionView.swift; sourceTree = "<group>"; };
+		165EEF442DDECAEC00EB98FA /* RetinaInjectionViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = RetinaInjectionViewModel.swift; path = HauteVision/RetinaInjectionViewModel.swift; sourceTree = "<group>"; };
+		165EEF452DDECAEC00EB98FA /* RetinaInjectionDataEntryView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = RetinaInjectionDataEntryView.swift; path = HauteVision/RetinaInjectionDataEntryView.swift; sourceTree = "<group>"; };
+		165EEF462DDECAEC00EB98FA /* RetinaInjectionMeasurement.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = RetinaInjectionMeasurement.swift; path = HauteVision/RetinaInjectionMeasurement.swift; sourceTree = "<group>"; };
+		169B8FE02DFC8F4900086647 /* Launch Screen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = "Launch Screen.storyboard"; path = "HauteVision/Assets.xcassets/Launch Screen.storyboard"; sourceTree = "<group>"; };
+		16C6F4852D7E84B500890B64 /* HauteVision.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HauteVision.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		16C6F5432D7E8A2000890B64 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = HauteVision/Assets.xcassets; sourceTree = "<group>"; };
+		16C6F54B2D7E8A2100890B64 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		16D97F192DA22DB9001EB2C5 /* Models.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = Models.swift; path = HauteVision/Models.swift; sourceTree = "<group>"; };
+		16E6055D2DA1B82400B865E0 /* FuchsDystrophyDataEntryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FuchsDystrophyDataEntryView.swift; path = HauteVision/FuchsDystrophyDataEntryView.swift; sourceTree = "<group>"; };
+		BD2EBABA2EFC9D7E00BD87F5 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		BD2EBABC2EFCA10600BD87F5 /* en.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = en.json; sourceTree = "<group>"; };
+		BD2EBABD2EFCA10600BD87F5 /* fr.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = fr.json; sourceTree = "<group>"; };
+		BD5BD2942E766A86001012F7 /* LocalizationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LocalizationManager.swift; path = HauteVision/LocalizationManager.swift; sourceTree = "<group>"; };
+		BD5BD3312E8F6DDA001012F7 /* BaseDataEntryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BaseDataEntryView.swift; path = HauteVision/BaseDataEntryView.swift; sourceTree = "<group>"; };
+		BD5BD3332E8F6E16001012F7 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = OnboardingView.swift; path = HauteVision/OnboardingView.swift; sourceTree = "<group>"; };
+		BD5BD3412E8F6F1C001012F7 /* TransplantMeasurement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TransplantMeasurement.swift; path = HauteVision/TransplantMeasurement.swift; sourceTree = "<group>"; };
+		BD5BD3432E8F6F57001012F7 /* SharedComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SharedComponents.swift; path = HauteVision/SharedComponents.swift; sourceTree = "<group>"; };
+		BD5BD3452E8F6F7C001012F7 /* ErrorHandling.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ErrorHandling.swift; path = HauteVision/ErrorHandling.swift; sourceTree = "<group>"; };
+		BD5BD3472E8F6FA8001012F7 /* PerformanceOptimizations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PerformanceOptimizations.swift; path = HauteVision/PerformanceOptimizations.swift; sourceTree = "<group>"; };
+		BD5BD3492E8F6FCB001012F7 /* MeasurementInfoSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MeasurementInfoSheet.swift; path = HauteVision/MeasurementInfoSheet.swift; sourceTree = "<group>"; };
+		BD5BD34B2E8F6FE9001012F7 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Extensions.swift; path = HauteVision/Extensions.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		16C6F4822D7E84B500890B64 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				16C6F5082D7E878000890B64 /* FirebaseAppCheck in Frameworks */,
+				16C6F53B2D7E895F00890B64 /* FirebaseAuth in Frameworks */,
+				16C6F5022D7E878000890B64 /* FirebaseAnalytics in Frameworks */,
+				16C6F50A2D7E878000890B64 /* FirebaseAppDistribution-Beta in Frameworks */,
+				16C6F53D2D7E897100890B64 /* FirebaseFirestore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		16C6F47C2D7E84B500890B64 = {
+			isa = PBXGroup;
+			children = (
+				BD5BD34B2E8F6FE9001012F7 /* Extensions.swift */,
+				BD5BD3492E8F6FCB001012F7 /* MeasurementInfoSheet.swift */,
+				BD5BD3472E8F6FA8001012F7 /* PerformanceOptimizations.swift */,
+				BD5BD3452E8F6F7C001012F7 /* ErrorHandling.swift */,
+				BD5BD3432E8F6F57001012F7 /* SharedComponents.swift */,
+				BD5BD3412E8F6F1C001012F7 /* TransplantMeasurement.swift */,
+				BD5BD3332E8F6E16001012F7 /* OnboardingView.swift */,
+				BD5BD3312E8F6DDA001012F7 /* BaseDataEntryView.swift */,
+				BD5BD2942E766A86001012F7 /* LocalizationManager.swift */,
+				BD2EBABE2EFCA10600BD87F5 /* Localization */,
+				16C6F5432D7E8A2000890B64 /* Assets.xcassets */,
+				169B8FE02DFC8F4900086647 /* Launch Screen.storyboard */,
+				16269E952DF235090035DA57 /* AboutUsView.swift */,
+				16544E482DA06CD30044E75D /* AuthViewModel.swift */,
+				165EEF412DDADCCA00EB98FA /* ChartContentView.swift */,
+				16544E432DA06CD20044E75D /* ContentView.swift */,
+				16544E592DA06CD40044E75D /* CornealTransplantDataEntryView.swift */,
+				16544E582DA06CD40044E75D /* CornealTransplantView.swift */,
+				16544E512DA06CD40044E75D /* CornealTransplantViewModel.swift */,
+				16544E4F2DA06CD30044E75D /* DataGraphView.swift */,
+				16544E472DA06CD30044E75D /* DryEyeDataEntryView.swift */,
+				16544E5D2DA06CD50044E75D /* DryEyeView.swift */,
+				16544E572DA06CD40044E75D /* DryEyeViewModel.swift */,
+				16544E5A2DA06CD50044E75D /* EditProfileView.swift */,
+				16E6055D2DA1B82400B865E0 /* FuchsDystrophyDataEntryView.swift */,
+				16544E552DA06CD40044E75D /* FuchsDystrophyView.swift */,
+				16544E4C2DA06CD30044E75D /* HauteVisionApp.swift */,
+				16544E492DA06CD30044E75D /* InputView.swift */,
+				16544E562DA06CD40044E75D /* KeratoconusDataEntryView.swift */,
+				16544E4A2DA06CD30044E75D /* KeratoconusMeasurement.swift */,
+				16544E3E2DA06CD20044E75D /* KeratoconusView.swift */,
+				16544E4D2DA06CD30044E75D /* KeratoconusViewModel.swift */,
+				16051A332DBC1CF8004FBAE0 /* GlaucomaDataEntryView.swift */,
+				16051A322DBC1CF8004FBAE0 /* GlaucomaMeasurement.swift */,
+				16051A312DBC1CF7004FBAE0 /* GlaucomaView.swift */,
+				16051A342DBC1CF8004FBAE0 /* GlaucomaViewModel.swift */,
+				16544E522DA06CD40044E75D /* LoginView.swift */,
+				16544E3F2DA06CD20044E75D /* MainTabView.swift */,
+				16D97F192DA22DB9001EB2C5 /* Models.swift */,
+				16544E452DA06CD20044E75D /* MyHealthView.swift */,
+				16544E5E2DA06CD50044E75D /* MyRemindersView.swift */,
+				16544E4E2DA06CD30044E75D /* ProfileView.swift */,
+				16544E4B2DA06CD30044E75D /* RegistrationView.swift */,
+				165EEF452DDECAEC00EB98FA /* RetinaInjectionDataEntryView.swift */,
+				165EEF462DDECAEC00EB98FA /* RetinaInjectionMeasurement.swift */,
+				165EEF432DDECAEC00EB98FA /* RetinaInjectionView.swift */,
+				165EEF442DDECAEC00EB98FA /* RetinaInjectionViewModel.swift */,
+				16544E442DA06CD20044E75D /* SharedTypes.swift */,
+				16544E542DA06CD40044E75D /* User.swift */,
+				BD2EBABA2EFC9D7E00BD87F5 /* GoogleService-Info.plist */,
+				16C6F54A2D7E8A2100890B64 /* Preview Content */,
+				16C6F4862D7E84B500890B64 /* Products */,
+				16C6F5392D7E895F00890B64 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		16C6F4862D7E84B500890B64 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				16C6F4852D7E84B500890B64 /* HauteVision.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		16C6F5392D7E895F00890B64 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		16C6F54A2D7E8A2100890B64 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				16C6F54B2D7E8A2100890B64 /* Preview Assets.xcassets */,
+			);
+			name = "Preview Content";
+			path = "HauteVision/Preview Content";
+			sourceTree = "<group>";
+		};
+		BD2EBABE2EFCA10600BD87F5 /* Localization */ = {
+			isa = PBXGroup;
+			children = (
+				BD2EBABC2EFCA10600BD87F5 /* en.json */,
+				BD2EBABD2EFCA10600BD87F5 /* fr.json */,
+			);
+			path = Localization;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		16C6F4842D7E84B500890B64 /* HauteVision */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 16C6F4932D7E84BA00890B64 /* Build configuration list for PBXNativeTarget "HauteVision" */;
+			buildPhases = (
+				16C6F4812D7E84B500890B64 /* Sources */,
+				16C6F4822D7E84B500890B64 /* Frameworks */,
+				16C6F4832D7E84B500890B64 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HauteVision;
+			packageProductDependencies = (
+				16C6F5012D7E878000890B64 /* FirebaseAnalytics */,
+				16C6F5072D7E878000890B64 /* FirebaseAppCheck */,
+				16C6F5092D7E878000890B64 /* FirebaseAppDistribution-Beta */,
+				16C6F53A2D7E895F00890B64 /* FirebaseAuth */,
+				16C6F53C2D7E897100890B64 /* FirebaseFirestore */,
+			);
+			productName = HauteVision;
+			productReference = 16C6F4852D7E84B500890B64 /* HauteVision.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		16C6F47D2D7E84B500890B64 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					16C6F4842D7E84B500890B64 = {
+						CreatedOnToolsVersion = 15.2;
+						LastSwiftMigration = 1520;
+					};
+				};
+			};
+			buildConfigurationList = 16C6F4802D7E84B500890B64 /* Build configuration list for PBXProject "HauteVision" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 16C6F47C2D7E84B500890B64;
+			packageReferences = (
+				16C6F5002D7E878000890B64 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			productRefGroup = 16C6F4862D7E84B500890B64 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				16C6F4842D7E84B500890B64 /* HauteVision */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		16C6F4832D7E84B500890B64 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				16C6F5512D7E8A2100890B64 /* Assets.xcassets in Resources */,
+				BD2EBABF2EFCA10600BD87F5 /* fr.json in Resources */,
+				BD2EBAC02EFCA10600BD87F5 /* en.json in Resources */,
+				16C6F5582D7E8A2100890B64 /* Preview Assets.xcassets in Resources */,
+				BD2EBABB2EFC9D7E00BD87F5 /* GoogleService-Info.plist in Resources */,
+				169B8FE12DFC8F4A00086647 /* Launch Screen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		16C6F4812D7E84B500890B64 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BD5BD34C2E8F6FE9001012F7 /* Extensions.swift in Sources */,
+				BD5BD34A2E8F6FCB001012F7 /* MeasurementInfoSheet.swift in Sources */,
+				BD5BD3482E8F6FA8001012F7 /* PerformanceOptimizations.swift in Sources */,
+				BD5BD3462E8F6F7C001012F7 /* ErrorHandling.swift in Sources */,
+				BD5BD3442E8F6F57001012F7 /* SharedComponents.swift in Sources */,
+				BD5BD3422E8F6F1C001012F7 /* TransplantMeasurement.swift in Sources */,
+				BD5BD3342E8F6E16001012F7 /* OnboardingView.swift in Sources */,
+				BD5BD3322E8F6DDA001012F7 /* BaseDataEntryView.swift in Sources */,
+				16D97F1A2DA22DB9001EB2C5 /* Models.swift in Sources */,
+				16544E7B2DA06CD50044E75D /* EditProfileView.swift in Sources */,
+				165EEF4A2DDECAEC00EB98FA /* RetinaInjectionMeasurement.swift in Sources */,
+				16051A372DBC1CF9004FBAE0 /* GlaucomaDataEntryView.swift in Sources */,
+				16544E6A2DA06CD50044E75D /* InputView.swift in Sources */,
+				16544E652DA06CD50044E75D /* SharedTypes.swift in Sources */,
+				16544E682DA06CD50044E75D /* DryEyeDataEntryView.swift in Sources */,
+				16051A352DBC1CF9004FBAE0 /* GlaucomaView.swift in Sources */,
+				16544E662DA06CD50044E75D /* MyHealthView.swift in Sources */,
+				16544E782DA06CD50044E75D /* DryEyeViewModel.swift in Sources */,
+				16544E7F2DA06CD50044E75D /* MyRemindersView.swift in Sources */,
+				165EEF422DDADCCA00EB98FA /* ChartContentView.swift in Sources */,
+				16544E642DA06CD50044E75D /* ContentView.swift in Sources */,
+				16544E732DA06CD50044E75D /* LoginView.swift in Sources */,
+				16544E792DA06CD50044E75D /* CornealTransplantView.swift in Sources */,
+				16544E702DA06CD50044E75D /* DataGraphView.swift in Sources */,
+				16544E6E2DA06CD50044E75D /* KeratoconusViewModel.swift in Sources */,
+				165EEF482DDECAEC00EB98FA /* RetinaInjectionViewModel.swift in Sources */,
+				16544E6F2DA06CD50044E75D /* ProfileView.swift in Sources */,
+				16544E6C2DA06CD50044E75D /* RegistrationView.swift in Sources */,
+				16051A382DBC1CF9004FBAE0 /* GlaucomaViewModel.swift in Sources */,
+				16544E692DA06CD50044E75D /* AuthViewModel.swift in Sources */,
+				16544E5F2DA06CD50044E75D /* KeratoconusView.swift in Sources */,
+				16544E722DA06CD50044E75D /* CornealTransplantViewModel.swift in Sources */,
+				16544E762DA06CD50044E75D /* FuchsDystrophyView.swift in Sources */,
+				16E6055E2DA1B82400B865E0 /* FuchsDystrophyDataEntryView.swift in Sources */,
+				16051A362DBC1CF9004FBAE0 /* GlaucomaMeasurement.swift in Sources */,
+				165EEF472DDECAEC00EB98FA /* RetinaInjectionView.swift in Sources */,
+				16544E752DA06CD50044E75D /* User.swift in Sources */,
+				16544E772DA06CD50044E75D /* KeratoconusDataEntryView.swift in Sources */,
+				16544E7E2DA06CD50044E75D /* DryEyeView.swift in Sources */,
+				16544E602DA06CD50044E75D /* MainTabView.swift in Sources */,
+				16544E6B2DA06CD50044E75D /* KeratoconusMeasurement.swift in Sources */,
+				BD5BD2952E766A86001012F7 /* LocalizationManager.swift in Sources */,
+				16544E7A2DA06CD50044E75D /* CornealTransplantDataEntryView.swift in Sources */,
+				16269E962DF235090035DA57 /* AboutUsView.swift in Sources */,
+				16544E6D2DA06CD50044E75D /* HauteVisionApp.swift in Sources */,
+				165EEF492DDECAEC00EB98FA /* RetinaInjectionDataEntryView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		16C6F4912D7E84BA00890B64 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 6MPLX7YDY6;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		16C6F4922D7E84BA00890B64 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 6MPLX7YDY6;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		16C6F4942D7E84BA00890B64 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_ASSET_PATHS = "\"HauteVision/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Haute Vision";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.medical";
+				INFOPLIST_KEY_NSPrincipalClass = HauteVision.HauteVisionApp;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "Launch Screen.storyboard";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 5.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_BUNDLE_IDENTIFIER = com.romibonomo.HauteVision;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		16C6F4952D7E84BA00890B64 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1.0;
+				DEVELOPMENT_ASSET_PATHS = "\"HauteVision/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Haute Vision";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.medical";
+				INFOPLIST_KEY_NSPrincipalClass = HauteVision.HauteVisionApp;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "Launch Screen.storyboard";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 5.0;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_BUNDLE_IDENTIFIER = com.romibonomo.HauteVision;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		16C6F4802D7E84B500890B64 /* Build configuration list for PBXProject "HauteVision" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				16C6F4912D7E84BA00890B64 /* Debug */,
+				16C6F4922D7E84BA00890B64 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		16C6F4932D7E84BA00890B64 /* Build configuration list for PBXNativeTarget "HauteVision" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				16C6F4942D7E84BA00890B64 /* Debug */,
+				16C6F4952D7E84BA00890B64 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		16C6F5002D7E878000890B64 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.9.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		16C6F5012D7E878000890B64 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 16C6F5002D7E878000890B64 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		16C6F5072D7E878000890B64 /* FirebaseAppCheck */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 16C6F5002D7E878000890B64 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAppCheck;
+		};
+		16C6F5092D7E878000890B64 /* FirebaseAppDistribution-Beta */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 16C6F5002D7E878000890B64 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseAppDistribution-Beta";
+		};
+		16C6F53A2D7E895F00890B64 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 16C6F5002D7E878000890B64 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		16C6F53C2D7E897100890B64 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 16C6F5002D7E878000890B64 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 16C6F47D2D7E84B500890B64 /* Project object */;
+}

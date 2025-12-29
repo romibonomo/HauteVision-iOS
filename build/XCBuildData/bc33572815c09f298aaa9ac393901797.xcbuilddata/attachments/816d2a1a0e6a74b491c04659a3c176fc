@@ -1,4 +1,0 @@
-module opensslWrapper {
-umbrella "/Users/romibonomo/Library/Developer/Xcode/DerivedData/HauteVision-dnxlrwzgsyedulcsqqrghrootezg/SourcePackages/checkouts/grpc-binary/openssl-grpc-Wrapper/include"
-export *
-}

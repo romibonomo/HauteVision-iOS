@@ -1,4 +1,0 @@
-module GTMSessionFetcherCore {
-umbrella "/Users/romibonomo/Library/Developer/Xcode/DerivedData/HauteVision-dnxlrwzgsyedulcsqqrghrootezg/SourcePackages/checkouts/gtm-session-fetcher/Sources/Core/Public"
-export *
-}
