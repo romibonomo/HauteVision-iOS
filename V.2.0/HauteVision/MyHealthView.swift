@@ -47,7 +47,7 @@ struct MyHealthView: View {
                                     .id(currentLanguage) // Force re-render on language change
                             }
                             .id("corneal_health_\(currentLanguage)") // Force NavigationLink re-render on language change
-                            .accessibilityLabel("Corneal Health")
+                            .accessibilityLabel("corneal_health_accessibility".localized())
                             .accessibilityHint("Tap to view corneal health information and measurements")
                             // Glaucoma
                             NavigationLink(destination: GlaucomaView()) {
@@ -60,7 +60,7 @@ struct MyHealthView: View {
                                 ConditionRow(iconName: "Retina_icon", iconColor: .purple, title: "retinal_injections".localized())
                                     .id(currentLanguage) // Force re-render on language change
                             }
-                            .id("retinal_injections_\(currentLanguage)") // Force NavigationLink re-render on language change
+                            .id("retinal_injections\(currentLanguage)") // Force NavigationLink re-render on language change
                         }
                         Spacer()
                     }

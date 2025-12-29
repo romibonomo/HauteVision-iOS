@@ -117,7 +117,7 @@ struct FuchsDystrophyDataEntryView: View {
         }
         .navigationTitle(isEditing ? LocalizedStringKey.editMeasurement.localized() : LocalizedStringKey.addMeasurement.localized())
         .navigationBarTitleDisplayMode(.inline)
-        .alert("Error", isPresented: $showingError) {
+        .alert(LocalizedStringKey.error.localized(), isPresented: $showingError) {
             Button(LocalizedStringKey.ok.localized(), role: .cancel) { }
         } message: {
             Text(errorMessage)
@@ -921,7 +921,7 @@ struct FuchsQuestionnaireView: View {
         } message: {
             Text(LocalizedStringKey.answerAllQuestions.localized())
         }
-        .alert("Citation Française", isPresented: $showingFrenchCitation) {
+        .alert("citation_francaise".localized(), isPresented: $showingFrenchCitation) {
             Button(LocalizedStringKey.ok.localized(), role: .cancel) { }
         } message: {
             Text(LocalizedStringKey.frenchCitation.localized())

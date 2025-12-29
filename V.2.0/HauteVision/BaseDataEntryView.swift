@@ -218,7 +218,7 @@ struct SharedInputField: View {
                             .foregroundColor(AppConstants.primaryBlue)
                             .font(.caption)
                     }
-                    .accessibilityLabel("Show \(title) information")
+                    .accessibilityLabel("show_information_for".localized().replacingOccurrences(of: "{title}", with: title))
                 }
             }
             
@@ -226,7 +226,7 @@ struct SharedInputField: View {
                 .textFieldStyle(RoundedBorderTextFieldStyle())
                 .keyboardType(keyboardType)
                 .accessibilityLabel(title)
-                .accessibilityValue(text.isEmpty ? "Empty" : text)
+                .accessibilityValue(text.isEmpty ? "empty".localized() : text)
         }
     }
 }
@@ -264,7 +264,7 @@ struct SharedToggleField: View {
                                 .foregroundColor(AppConstants.primaryBlue)
                                 .font(.caption)
                         }
-                        .accessibilityLabel("Show \(title) information")
+                        .accessibilityLabel("show_information_for".localized().replacingOccurrences(of: "{title}", with: title))
                     }
                 }
             }
@@ -311,7 +311,7 @@ struct SharedPickerField<T: CaseIterable & Hashable & RawRepresentable>: View wh
                             .foregroundColor(AppConstants.primaryBlue)
                             .font(.caption)
                     }
-                    .accessibilityLabel("Show \(title) information")
+                    .accessibilityLabel("show_information_for".localized().replacingOccurrences(of: "{title}", with: title))
                 }
             }
             

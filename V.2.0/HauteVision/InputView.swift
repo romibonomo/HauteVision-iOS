@@ -58,8 +58,8 @@ struct InputView: View {
 struct InputView_Previews: PreviewProvider{
     static var previews: some View{
         VStack(spacing: 20) {
-            InputView(text: .constant(""), title: "Email Address", placeholder: "name@example.com")
-            InputView(text: .constant(""), title: "Password", placeholder: "Enter your password", isSecureField: true)
+            InputView(text: .constant(""), title: "email_address".localized(), placeholder: "email_address_placeholder".localized())
+            InputView(text: .constant(""), title: "password_title".localized(), placeholder: "enter_your_password".localized(), isSecureField: true)
         }
         .padding()
     }

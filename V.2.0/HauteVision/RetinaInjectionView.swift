@@ -438,7 +438,7 @@ private extension RetinaInjectionView {
                 .clipShape(RoundedRectangle(cornerRadius: 10))
                 .padding(.horizontal, 10)
                 .accessibilityElement(children: .combine)
-                .accessibilityLabel("Upcoming follow up on \(dateString(next))")
+                .accessibilityLabel("upcoming_follow_up_on".localized().replacingOccurrences(of: "{date}", with: dateString(next)))
             }
         }
     }

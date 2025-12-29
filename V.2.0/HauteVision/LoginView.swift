@@ -65,16 +65,16 @@ struct LoginView: View {
                 MainTabView()
                     .navigationBarBackButtonHidden()
             }
-            .alert("Account Not Found", isPresented: $showCreateAccountAlert) {
+            .alert("account_not_found".localized(), isPresented: $showCreateAccountAlert) {
                 Button(LocalizedStringKey.cancel.localized(), role: .cancel) { }
-                NavigationLink("Create Account") {
+                NavigationLink("create_account".localized()) {
                     RegistrationView()
                         .navigationBarBackButtonHidden(true)
                 }
             } message: {
                 Text("\(LocalizedStringKey.wouldYouLikeToCreate.localized()) \(email)?")
             }
-            .alert("Reset Password", isPresented: $showResetPasswordAlert) {
+            .alert("reset_password".localized(), isPresented: $showResetPasswordAlert) {
                 Button(LocalizedStringKey.cancel.localized(), role: .cancel) { }
                 Button(LocalizedStringKey.reset.localized()) {
                     handlePasswordReset()
@@ -82,7 +82,7 @@ struct LoginView: View {
             } message: {
                 Text("\(LocalizedStringKey.sendPasswordResetEmail.localized()) \(email)?")
             }
-            .alert("Password Reset Email Sent", isPresented: $showResetConfirmation) {
+            .alert("password_reset_email_sent".localized(), isPresented: $showResetConfirmation) {
                 Button(LocalizedStringKey.ok.localized(), role: .cancel) { }
             } message: {
                 Text(LocalizedStringKey.checkYourEmail.localized())
@@ -90,10 +90,10 @@ struct LoginView: View {
         }
         .onChange(of: viewModel.networkAvailable) {
             if !viewModel.networkAvailable {
-                errorMessage = "No internet connection. Please check your network settings and try again."
+                errorMessage = "no_internet_connection".localized()
             } else {
                 // If network becomes available again, clear the error message
-                if errorMessage == "No internet connection. Please check your network settings and try again." {
+                if errorMessage == "no_internet_connection".localized() {
                     errorMessage = nil
                 }
             }
@@ -114,8 +114,8 @@ struct LoginView: View {
         VStack(spacing: 24) {
             VStack(alignment: .leading, spacing: 4) {
                 InputView(text: $email, 
-                        title: "Email Address", 
-                        placeholder: "name@example.com")
+                        title: "email_address".localized(), 
+                        placeholder: "email_address_placeholder".localized())
                     .autocapitalization(.none)
                     .textInputAutocapitalization(.never)
                     .disabled(isInputDisabled)
@@ -135,8 +135,8 @@ struct LoginView: View {
             }
             
             InputView(text: $password, 
-                    title: "Password", 
-                    placeholder: "Enter your password", 
+                    title: "password_title".localized(), 
+                    placeholder: "enter_your_password".localized(), 
                     isSecureField: true)
                 .disabled(isInputDisabled)
                 .onChange(of: password) { _, _ in
@@ -166,7 +166,7 @@ struct LoginView: View {
     private var forgotPasswordSection: some View {
         Button {
             if email.isEmpty || !email.contains("@") {
-                errorMessage = "Please enter a valid email address to reset your password"
+                errorMessage = "enter_valid_email_to_reset_password".localized()
             } else {
                 showResetPasswordAlert = true
             }
@@ -229,7 +229,7 @@ struct LoginView: View {
         if email.isEmpty {
             emailValidationMessage = nil
         } else if !email.contains("@") || !email.contains(".") {
-            emailValidationMessage = "Please enter a valid email address"
+            emailValidationMessage = "please_enter_valid_email_address".localized()
         } else {
             emailValidationMessage = nil
         }
@@ -241,7 +241,7 @@ struct LoginView: View {
         }
         
         if !viewModel.networkAvailable {
-            errorMessage = "No internet connection. Please check your network settings and try again."
+            errorMessage = "no_internet_connection".localized()
             return
         }
         
@@ -270,27 +270,27 @@ struct LoginView: View {
         if nsError.domain == AuthErrorDomain {
             switch nsError.code {
             case AuthErrorCode.wrongPassword.rawValue:
-                errorMessage = "Incorrect password. Please check and try again."
+                errorMessage = "incorrect_password_check_again".localized()
             case AuthErrorCode.userNotFound.rawValue:
                 showCreateAccountAlert = true
                 return
             case AuthErrorCode.userDisabled.rawValue:
-                errorMessage = "This account has been disabled. Please contact support."
+                errorMessage = "account_disabled_contact_support".localized()
             case AuthErrorCode.invalidEmail.rawValue:
-                errorMessage = "Invalid email format. Please enter a valid email address."
+                errorMessage = "invalid_email_format_enter_valid".localized()
             case AuthErrorCode.tooManyRequests.rawValue:
-                errorMessage = "Too many failed login attempts. Please try again later."
+                errorMessage = "too_many_failed_attempts".localized()
             default:
-                errorMessage = "Sign in failed. Please check your email and password."
+                errorMessage = "sign_in_failed_check_credentials".localized()
             }
         }
         // Handle network error
         else if nsError.domain == "AuthError" && nsError.code == -1 {
-            errorMessage = "Network error. Please check your connection and try again."
+            errorMessage = "network_error_check_connection".localized()
         }
         // Handle other errors
         else {
-            errorMessage = "Unable to sign in. Please try again later."
+            errorMessage = "unable_to_sign_in_try_later".localized()
         }
     }
     
@@ -303,11 +303,11 @@ struct LoginView: View {
                 let nsError = error as NSError
                 
                 if nsError.domain == AuthErrorDomain && nsError.code == AuthErrorCode.userNotFound.rawValue {
-                    errorMessage = "No account found with this email address."
+                    errorMessage = "no_account_found_email".localized()
                 } else if nsError.domain == "AuthError" && nsError.code == -1 {
-                    errorMessage = "Network error. Please check your connection and try again."
+                    errorMessage = "network_error_check_connection".localized()
                 } else {
-                    errorMessage = "Failed to send reset email. Please verify your email address."
+                    errorMessage = "failed_to_send_reset_email".localized()
                 }
             }
         }

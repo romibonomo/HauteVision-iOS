@@ -768,7 +768,7 @@ struct DryEyeMeasurementCard: View {
                                     .fontWeight(.medium)
                                     .foregroundColor(.secondary)
                             }
-                            Text("—")
+                            Text("em_dash".localized())
                                 .font(.title2)
                                 .fontWeight(.bold)
                                 .foregroundColor(.gray.opacity(0.5))
@@ -823,7 +823,7 @@ struct DryEyeMeasurementCard: View {
                                     .fontWeight(.medium)
                                     .foregroundColor(.secondary)
                             }
-                            Text("—")
+                            Text("em_dash".localized())
                                 .font(.title2)
                                 .fontWeight(.bold)
                                 .foregroundColor(.gray.opacity(0.5))
@@ -879,7 +879,7 @@ struct DryEyeMeasurementCard: View {
                                     .fontWeight(.medium)
                                     .foregroundColor(.secondary)
                             }
-                            Text("—")
+                            Text("em_dash".localized())
                                 .font(.title2)
                                 .fontWeight(.bold)
                                 .foregroundColor(.gray.opacity(0.5))

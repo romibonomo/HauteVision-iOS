@@ -683,11 +683,11 @@ struct DryEyeDataEntryView: View {
                 (
                     Text("\(LocalizedStringKey.normal.localized()): \(LocalizedStringKey.normalRangeMeibography.localized())")
                         .foregroundColor(.green)
-                    + Text(" | ")
+                    + Text("pipe_separator".localized())
                         .foregroundColor(.gray)
                     + Text("\(LocalizedStringKey.moderate.localized()): \(LocalizedStringKey.moderateRange.localized())")
                         .foregroundColor(.orange)
-                    + Text(" | ")
+                    + Text("pipe_separator".localized())
                         .foregroundColor(.gray)
                     + Text("\(LocalizedStringKey.severe.localized()): \(LocalizedStringKey.severeRange.localized())")
                         .foregroundColor(.red)
@@ -1151,7 +1151,7 @@ struct OSDIQuestionnaireView: View {
                         .foregroundColor(.secondary)
                         .lineSpacing(1)
                     
-                    Text("© 2000 American Medical Association")
+                    Text("copyright_2000_ama".localized())
                         .font(.caption)
                         .foregroundColor(.secondary)
                     

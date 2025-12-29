@@ -292,7 +292,7 @@ struct GlaucomaDataEntryView: View {
                         TextField("Add any additional notes...", text: $notes, axis: .vertical)
                             .textFieldStyle(RoundedBorderTextFieldStyle())
                             .lineLimit(3...6)
-                            .accessibilityLabel("Notes field")
+                            .accessibilityLabel("notes_field".localized())
                             .accessibilityValue(notes.isEmpty ? "Empty" : notes)
                     }
                 }

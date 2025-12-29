@@ -41,8 +41,8 @@ struct RegistrationView: View {
                 VStack(spacing: 24) {
                     VStack(alignment: .leading, spacing: 4) {
                         InputView(text: $email,
-                                 title: "Email Address",
-                                 placeholder: "name@example.com",
+                                 title: "email_address".localized(),
+                                 placeholder: "email_address_placeholder".localized(),
                                  isSecureField: false)
                             .textInputAutocapitalization(.never)
                             .disabled(isRegistering)
@@ -59,8 +59,8 @@ struct RegistrationView: View {
                     
                     VStack(alignment: .leading, spacing: 4) {
                         InputView(text: $fullName,
-                                 title: "Full Name",
-                                 placeholder: "Enter your full name",
+                                 title: "full_name".localized(),
+                                 placeholder: "enter_your_full_name".localized(),
                                  isSecureField: false)
                             .disabled(isRegistering)
                             .onChange(of: fullName) { _, newValue in
@@ -76,8 +76,8 @@ struct RegistrationView: View {
                     
                     VStack(alignment: .leading, spacing: 4) {
                         InputView(text: $password,
-                                 title: "Password",
-                                 placeholder: "Enter your password",
+                                 title: "password_title".localized(),
+                                 placeholder: "enter_your_password".localized(),
                                  isSecureField: true)
                             .disabled(isRegistering)
                             .onChange(of: password) { _, newValue in
@@ -93,13 +93,13 @@ struct RegistrationView: View {
                     
                     VStack(alignment: .leading, spacing: 4) {
                         InputView(text: $confirmPassword,
-                                 title: "Confirm Password",
-                                 placeholder: "Confirm your password",
+                                 title: "confirm_password".localized(),
+                                 placeholder: "confirm_your_password".localized(),
                                  isSecureField: true)
                             .disabled(isRegistering)
                         
                         if !confirmPassword.isEmpty {
-                            Text(password == confirmPassword ? "Passwords match" : "Passwords do not match")
+                            Text(password == confirmPassword ? "passwords_match".localized() : "passwords_do_not_match".localized())
                                 .font(.caption)
                                 .foregroundColor(password == confirmPassword ? Color(red: 68/255, green: 55/255, blue: 235/255) : .red)
                         }
@@ -152,7 +152,7 @@ struct RegistrationView: View {
                     .navigationBarBackButtonHidden()
             }
         }
-        .alert("Error", isPresented: $showingAlert) {
+        .alert(LocalizedStringKey.error.localized(), isPresented: $showingAlert) {
             Button(LocalizedStringKey.ok.localized(), role: .cancel) { }
         } message: {
             Text(alertMessage)
@@ -163,7 +163,7 @@ struct RegistrationView: View {
         if email.isEmpty {
             emailValidationMessage = nil
         } else if !email.contains("@") || !email.contains(".") {
-            emailValidationMessage = "Please enter a valid email address"
+            emailValidationMessage = "please_enter_valid_email_address".localized()
         } else {
             emailValidationMessage = nil
         }
@@ -173,7 +173,7 @@ struct RegistrationView: View {
         if name.isEmpty {
             nameValidationMessage = nil
         } else if name.count < 2 {
-            nameValidationMessage = "Name is too short"
+            nameValidationMessage = "name_too_short".localized()
         } else {
             nameValidationMessage = nil
         }
@@ -183,7 +183,7 @@ struct RegistrationView: View {
         if password.isEmpty {
             passwordValidationMessage = nil
         } else if password.count < 6 {
-            passwordValidationMessage = "Password must be at least 6 characters"
+            passwordValidationMessage = "password_must_be_at_least_6_characters".localized()
         } else {
             passwordValidationMessage = nil
         }
@@ -220,16 +220,16 @@ struct RegistrationView: View {
         if nsError.domain == AuthErrorDomain {
             switch nsError.code {
             case AuthErrorCode.emailAlreadyInUse.rawValue:
-                alertMessage = "This email is already registered. Please sign in instead."
+                alertMessage = "email_already_registered_sign_in".localized()
             case AuthErrorCode.invalidEmail.rawValue:
-                alertMessage = "Please enter a valid email address."
+                alertMessage = "please_enter_valid_email_address".localized()
             case AuthErrorCode.weakPassword.rawValue:
-                alertMessage = "Password is too weak. Please use a stronger password."
+                alertMessage = "password_too_weak".localized()
             default:
-                alertMessage = "Failed to create account. Please try again."
+                alertMessage = "failed_to_create_account".localized()
             }
         } else {
-            alertMessage = "An error occurred. Please try again."
+            alertMessage = "an_error_occurred_try_again".localized()
         }
         
         showingAlert = true
