@@ -1,0 +1,14 @@
+# Ignore everything
+/*
+
+# Except V.2.0 folder
+!/V.2.0/
+!/V.2.0/**
+
+# Ignore large video files
+*.mp4
+*.mov
+*.avi
+*.pdf
+MVPs/
+outline/
